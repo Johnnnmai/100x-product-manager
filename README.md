@@ -1,3 +1,5 @@
+
+> 📥 **Free by email, no checkout:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=100x-product-manager). Instant download, one confirm email, unsubscribe anytime.
 <p align="center">
   <img src="assets/readme-hero.svg" alt="100X PM with Lighty visual identity" width="100%">
 </p>
