@@ -1,4 +1,6 @@
 
+> 🗂️ **Free ($0):** [PM Interview Framework Cards, 11 frameworks on quick-reference cards](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=100x-product-manager). Leave the price at $0 and enter your email; the cards open in your browser right away. You may get a few follow-up emails and can unsubscribe any time.
+>
 > 📥 **Free by email, no checkout:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=100x-product-manager). Instant download, one confirm email, unsubscribe anytime.
 <p align="center">
   <img src="assets/readme-hero.svg" alt="100X PM with Lighty visual identity" width="100%">
